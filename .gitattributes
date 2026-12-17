@@ -1,0 +1,2 @@
+# Cargo verifies checksums of vendored files; never convert line endings.
+vendor/** -text
